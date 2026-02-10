@@ -40,3 +40,11 @@ git clone https://github.com/AhmedTrb/PDF_highlight_extractor.git
 
 5.The extracted highlights and notes will be saved in Markdown format in the specified output folder.
 
+## Installing with uv
+
+Add to an existing environment or create a new project and start from there.
+
+```bash
+uv init foo && cd foo
+uv add https://github.com/jwhittaker/PDF_highlight_extractor.git --branch uv-git-install-support
+```
