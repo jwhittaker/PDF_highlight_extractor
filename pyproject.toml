@@ -1,0 +1,11 @@
+[project]
+name = "pdf-highlight-extractor"
+version = "0.1.0"
+description = "Desktop app which extracts highlighted text and comments from PDF files into organized markdown text."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.4.2",
+    "pymupdf>=1.26.7",
+    "pyside6>=6.10.2",
+]
